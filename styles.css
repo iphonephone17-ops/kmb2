@@ -1,0 +1,40 @@
+:root {
+  --brand:#0ea5e9;
+  --brand-dark:#0369a1;
+  --ink:#0f172a;
+  --muted:#475569;
+  --bg:#f8fafc;
+  --card:#ffffff;
+}
+body {
+  font-family: sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  margin: 0;
+}
+header, footer {
+  background: var(--brand);
+  color: white;
+  padding: 1em;
+}
+nav a {
+  margin: 0 1em;
+  color: white;
+  text-decoration: none;
+}
+section {
+  padding: 2em;
+}
+.gallery img {
+  width: 150px;
+  margin: 0.5em;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+}
+.form input, .form textarea, .form button {
+  margin: 0.5em 0;
+  padding: 0.5em;
+}

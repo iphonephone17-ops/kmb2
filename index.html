@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glacier Freight</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo"><img src="assets/logo.svg" alt="Logo" /><span>Glacier Freight</span></a>
+    <nav>
+      <a href="#about">About Us</a>
+      <a href="#services">What We Do</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#careers">Work With Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section id="home"><h1>Refrigerated Freight You Can Trust</h1></section>
+    <section id="about"><h2>About Us</h2><p>We specialize in refrigerated food transport with a focus on safety, reliability, and sanitation.</p></section>
+    <section id="services"><h2>What We Do</h2><p>FTL, LTL, dedicated lanes, seasonal freight. We protect the cold chain every step of the way.</p></section>
+    <section id="gallery"><h2>Gallery</h2><div class="gallery">
+      <img src="assets/gallery1.svg" alt="Gallery image 1" />
+      <img src="assets/gallery2.svg" alt="Gallery image 2" />
+      <img src="assets/gallery3.svg" alt="Gallery image 3" />
+      <img src="assets/gallery4.svg" alt="Gallery image 4" />
+      <img src="assets/gallery5.svg" alt="Gallery image 5" />
+      <img src="assets/gallery6.svg" alt="Gallery image 6" />
+    </div></section>
+    <section id="careers"><h2>Work With Us</h2>
+      <ul>
+        <li>Competitive CPM with stop & detention pay</li>
+        <li>Home weekly options on select lanes</li>
+        <li>Modern equipment with in‑cab tech</li>
+        <li>Medical, dental, vision (company drivers)</li>
+        <li>Fuel card & quick pay (O/O)</li>
+      </ul>
+      <form class="form" name="apply" netlify>
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Tell us about your experience"></textarea>
+        <button type="submit">Apply Now</button>
+      </form>
+    </section>
+    <section id="contact"><h2>Get a Quote</h2>
+      <form class="form" name="quote" netlify>
+        <input type="text" name="origin" placeholder="Origin" required />
+        <input type="text" name="destination" placeholder="Destination" required />
+        <input type="number" name="pallets" placeholder="# of Pallets" />
+        <input type="text" name="setpoint" placeholder="Temperature Setpoint" />
+        <input type="date" name="pickup" placeholder="Pickup Date" />
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <strong>Contact</strong>
+    <p>Email: dispatch@glacierfreight.com<br/>Phone: (555) 555-0123</p>
+  </footer>
+</body>
+</html>
